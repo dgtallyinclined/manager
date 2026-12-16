@@ -1,6 +1,6 @@
 # Manager 2.3
 
-<sub>Formerly Manager. Same app, same licence, new name.</sub>
+<sub>Formerly System Sentry. Same app, same licence, new name.</sub>
 
 **One tiny Windows app that looks after your PC, your devices and your connections.**
 Your mouse, keyboard, screens, sound, Wi-Fi, Bluetooth, apps and storage, in one small window next to the clock.
@@ -11,13 +11,13 @@ Your mouse, keyboard, screens, sound, Wi-Fi, Bluetooth, apps and storage, in one
 
 [**Download the latest release**](../../releases/latest)  |  [**Buy a licence ($9)**](https://buy.polar.sh/polar_cl_ZwDDTx3mIVMecB9yPPVLnD0n4tjBzUP6Q31F00CNd72)
 
-<p align="center"><img src="docs/batteries.png" alt="Manager: battery levels for every device" width="320"></p>
+<p align="center"><img src="docs/screenshots/dashboard.png" alt="Manager dashboard: Wi-Fi, Bluetooth, processor, memory, drives and sound in one window" width="340"></p>
 
 ---
 
 ## Why it exists
 
-Manager started life as Manager, a small watcher for memory and battery. It now brings the whole desk under one roof: the **inputs** (mouse, keyboard, screens, sound), the **connections** (Wi-Fi, Bluetooth) and the **health** of the PC itself.
+Manager started life as System Sentry, a small watcher for memory and battery. It now brings the whole desk under one roof: the **inputs** (mouse, keyboard, screens, sound), the **connections** (Wi-Fi, Bluetooth) and the **health** of the PC itself.
 
 It replaces the heavy vendor apps (a 500 MB mouse suite, a separate volume mixer, a separate display tool, a separate clean-up tool) with one app you can read in a glance.
 
@@ -86,17 +86,20 @@ It replaces the heavy vendor apps (a 500 MB mouse suite, a separate volume mixer
 ## Screenshots
 
 <p align="center">
-<img src="docs/performance.png" alt="Performance" width="230">
-<img src="docs/settings.png" alt="Settings" width="230">
-<img src="docs/startup.png" alt="Startup apps" width="230">
+<img src="docs/screenshots/mouse.png" alt="Mouse: remap every button" width="250">
+<img src="docs/screenshots/keyboard.png" alt="Keyboard: remap any key" width="250">
+<img src="docs/screenshots/display.png" alt="Display: brightness, resolution, mirror or extend" width="250">
 </p>
 <p align="center">
-<img src="docs/batteries-light.png" alt="Batteries, light theme" width="230">
-<img src="docs/application-list.png" alt="Application list" width="230">
-<img src="docs/licence.png" alt="Licence" width="230">
+<img src="docs/screenshots/wifi.png" alt="Wi-Fi: saved networks in range" width="250">
+<img src="docs/screenshots/sound-apps.png" alt="Sound: volume for each app" width="250">
+<img src="docs/screenshots/pc.png" alt="PC: running apps, startup apps, free up space" width="250">
+</p>
+<p align="center">
+<img src="docs/screenshots/dashboard-dark.png" alt="Dashboard in dark mode" width="250">
 </p>
 
-<sub>Screenshots show the classic 1.x screens with sample data. The 2.3 window adds the Mouse, Keyboard, Display, Sound and Connections tabs.</sub>
+<sub>Light and dark follow Windows. The pictures use sample data.</sub>
 
 ## Install
 
